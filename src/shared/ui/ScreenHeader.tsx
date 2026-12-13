@@ -15,7 +15,7 @@ export class ScreenHeader extends Component<Props> {
     return (
       <header className="mb-6 flex flex-wrap items-center gap-3">
         <Button variant={ButtonVariant.Ghost} onClick={onBack} aria-label={CommonText.back}>
-          ←
+          <span className="inline-block rtl:-scale-x-100">←</span>
         </Button>
         <h1 className="title min-w-48 flex-1 text-2xl break-words sm:text-3xl">{title}</h1>
         {children}

@@ -1,28 +1,51 @@
+import { ActiveLocale } from '../../shared/i18n/ActiveLocale';
+import { Template } from '../../shared/i18n/Template';
+
 export class UrnText {
-  static readonly title = 'Sala da Urna';
-  static readonly movie = 'Nome do filme';
-  static readonly add = 'Pôr na urna';
-  static readonly remove = 'Tirar da urna';
-  static readonly alreadyDrawn = 'Esse filme já foi sorteado antes!';
-  static readonly benched = 'Na fila (fora desta rodada)';
-  static readonly confer = 'Conferir a urna';
-  static readonly history = 'Histórico';
-  static readonly rules = 'Regras do grupo';
-  static readonly restBadge = '0 vagas';
-  static readonly restFree =
-    'Descanso merecido! Como você venceu seguidas vezes, fica de fora desta urna e já ganha 1 vaga de volta na próxima sessão.';
-  static readonly restFixed =
-    'Descanso merecido! Você fica de fora desta urna e está na frente da fila para ganhar vaga de volta.';
+  static get title(): string {
+    return ActiveLocale.messages.urn.title;
+  }
+  static get movie(): string {
+    return ActiveLocale.messages.urn.movie;
+  }
+  static get add(): string {
+    return ActiveLocale.messages.urn.add;
+  }
+  static get remove(): string {
+    return ActiveLocale.messages.urn.remove;
+  }
+  static get alreadyDrawn(): string {
+    return ActiveLocale.messages.urn.alreadyDrawn;
+  }
+  static get benched(): string {
+    return ActiveLocale.messages.urn.benched;
+  }
+  static get confer(): string {
+    return ActiveLocale.messages.urn.confer;
+  }
+  static get history(): string {
+    return ActiveLocale.messages.urn.history;
+  }
+  static get rules(): string {
+    return ActiveLocale.messages.urn.rules;
+  }
+  static get restBadge(): string {
+    return ActiveLocale.messages.urn.restBadge;
+  }
+  static get restFree(): string {
+    return ActiveLocale.messages.urn.restFree;
+  }
+  static get restFixed(): string {
+    return ActiveLocale.messages.urn.restFixed;
+  }
 
   static slots(used: number, quota: number): string {
-    return `${used}/${quota} vagas`;
+    return Template.fill(ActiveLocale.messages.urn.slots, { used, count: quota });
   }
 
   static quotaStory(change: number): string {
-    if (change < 0) {
-      return `Você ganhou o último sorteio, então cedeu ${-change} lugar(es) na urna desta semana para dar mais chance aos outros.`;
-    }
-    if (change > 0) return `Você ganhou ${change} vaga extra depois do último sorteio.`;
-    return 'Estas são as suas vagas desta rodada.';
+    const { ceded, gained, unchanged } = ActiveLocale.messages.urn;
+    if (change === 0) return unchanged;
+    return Template.fill(change < 0 ? ceded : gained, { count: Math.abs(change) });
   }
 }

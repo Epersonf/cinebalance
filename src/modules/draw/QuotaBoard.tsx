@@ -11,7 +11,9 @@ export class QuotaBoard extends Component<{ pool: MoviePool; record: DrawRecord 
           <div key={person.id} className="flex justify-between gap-3">
             <dt style={{ color: person.color }}>{person.name}</dt>
             <dd>
-              {record.quotasBefore[person.id]} → <strong>{record.quotasAfter[person.id]}</strong> 🎟️
+              <span dir="ltr">
+                {record.quotasBefore[person.id]} → <strong>{record.quotasAfter[person.id]}</strong> 🎟️
+              </span>
             </dd>
           </div>
         ))}

@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "中文",
+    "tag": "zh-CN",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "返回",
+    "close": "关闭",
+    "hint": "提示",
+    "howItWorks": "怎么玩？",
+    "saveFailed": "无法保存到浏览器。请导出备份并释放空间。",
+    "language": "语言"
+  },
+  "errors": {
+    "blank-title": "请输入电影名称。",
+    "no-free-slot": "你本轮的名额已满。",
+    "incomplete-urn": "票箱还没有装满。",
+    "unknown-participant": "找不到该成员。",
+    "blank-pool-name": "请给小组起个名字。",
+    "blank-member-name": "每个人都需要名字。",
+    "duplicate-name": "有两位成员重名。",
+    "participant-count": "小组人数需为 2 到 8 人。",
+    "invalid-quota": "请选择每人的电影数量。"
+  },
+  "home": {
+    "title": "我的场次",
+    "tagline": "像影院售票一样公平的电影抽签",
+    "empty": "影厅还空着。创建第一个小组，开门售票吧！",
+    "create": "新建场次",
+    "remove": "删除",
+    "confirmRemove": "确定删除？",
+    "export": "导出备份",
+    "import": "导入备份",
+    "imported": "备份已导入！",
+    "invalidBackup": "该文件不是有效的备份。",
+    "sessions": "已放映场次：{count}"
+  },
+  "wizard": {
+    "steps": [
+      "身份",
+      "阵容",
+      "票箱规则"
+    ],
+    "poolName": "小组名称",
+    "icon": "图标",
+    "color": "主题色",
+    "rules": "约定规则（选填）",
+    "rulesHint": "例如：不重复放映；片长不超过 2 小时 30 分",
+    "addMember": "添加成员",
+    "removeMember": "移除成员",
+    "takePhoto": "拍照",
+    "uploadPhoto": "上传照片",
+    "photoFailed": "无法读取这张图片。",
+    "next": "继续",
+    "finish": "开门售票",
+    "fixedUrn": "固定票箱",
+    "fixedUrnHint": "电影总数永远不变！中签者把名额直接让给其他人，下一场他们可以多选。",
+    "freeCap": "自由上限",
+    "freeCapHint": "每人起始数量随意。中签者下一场少 1 个名额；其他人恢复 1 个，直到上限。",
+    "quota": "每人电影数",
+    "preview": "用你们的阵容演示",
+    "memberName": "第 {count} 位成员的名字"
+  },
+  "urn": {
+    "title": "票箱室",
+    "movie": "电影名称",
+    "add": "放入票箱",
+    "remove": "从票箱取出",
+    "alreadyDrawn": "这部电影以前抽中过！",
+    "benched": "候场（本轮不参与）",
+    "confer": "核对票箱",
+    "history": "历史记录",
+    "rules": "小组规则",
+    "restBadge": "0 个名额",
+    "restFree": "好好休息！你连续中签，本轮轮空，下一场恢复 1 个名额。",
+    "restFixed": "好好休息！你本轮轮空，下次优先恢复名额。",
+    "slots": "{used}/{count} 个名额",
+    "ceded": "你上次中签，让出了 {count} 个名额，让大家机会更多。",
+    "gained": "上次抽签后你多得了 {count} 个名额。",
+    "unchanged": "这是你本轮的名额。"
+  },
+  "draw": {
+    "conferenceTitle": "集体核对",
+    "conferenceHint": "开机前把屏幕给所有人看！大家一起确认票箱里的电影无误。",
+    "confirm": "所有人都核对过票箱了！",
+    "roll": "启动放映机",
+    "rolling": "放映中…",
+    "skip": "跳过动画",
+    "winner": "今天放映的是",
+    "nextRound": "下次聚会的名额",
+    "done": "返回票箱",
+    "pickedBy": "由 {name} 推荐"
+  },
+  "history": {
+    "title": "已放映的电影",
+    "empty": "还没有场次。放映机正等着呢！"
+  },
+  "help": {
+    "title": "票箱如何保证公平？",
+    "tabs": [
+      "基本思路",
+      "实例演示",
+      "公开透明"
+    ],
+    "spirit": [
+      "大家把想看的电影放进票箱。",
+      "放映机转动，随机选出 1 部电影。",
+      "电影被选中的人，下一场把机会让给别人。"
+    ],
+    "transparency": [
+      "没有暗箱操作：应用不会偏袒任何人。",
+      "只有胶片滚动的那一刻靠运气。其余一切都遵循同一规则。",
+      "在固定票箱中，没人会让出超过自己拥有的名额。名额优先给最少的人。"
+    ],
+    "people": [
+      "小安",
+      "小博",
+      "小可"
+    ],
+    "couple": "两人",
+    "trioFixed": "三人固定票箱",
+    "trioFree": "三人自由上限",
+    "session": "第 {count} 场",
+    "total": "票箱中 {count} 部",
+    "wins": "抽中了 {name} 的电影！"
+  }
+}

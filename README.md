@@ -22,6 +22,13 @@ constant, without adding randomness.
 
 Movies above a reduced quota are not deleted: they wait on a bench and stay out of the draw.
 
+## Languages
+
+English, Português, Español, Français, Italiano, Deutsch, 中文, 日本語, 한국어, Русский, العربية
+(right to left) and हिन्दी. The browser language is picked on first visit and the selector remembers
+your choice. Catalogs live in `src/shared/i18n/locales/`; a test checks that each one has every key
+and placeholder.
+
 ## The math
 
 State after each session: the quota vector $q = (q_1,\dots,q_N)$, with urn size $S = \sum_i q_i$.

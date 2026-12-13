@@ -15,7 +15,7 @@ export class PoolCard extends Component<Props> {
     const { pool, delay, onOpen, onDelete } = this.props;
     return (
       <Panel accent={pool.themeColor} delay={delay} className="lift">
-        <button type="button" className="w-full cursor-pointer text-left" onClick={onOpen}>
+        <button type="button" className="w-full cursor-pointer text-start" onClick={onOpen}>
           <span className="text-4xl">{pool.icon}</span>
           <h2 className="title truncate text-2xl">{pool.name}</h2>
           <p className="text-sm text-cream/60">{HomeText.sessions(pool.history.length)}</p>

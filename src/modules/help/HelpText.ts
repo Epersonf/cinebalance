@@ -1,29 +1,44 @@
+import { ActiveLocale } from '../../shared/i18n/ActiveLocale';
+import { Template } from '../../shared/i18n/Template';
+
 export class HelpText {
-  static readonly title = 'Como funciona a justiça da urna?';
-  static readonly tabs = ['O espírito da coisa', 'Exemplo real', 'Transparência'];
-  static readonly spirit = [
-    ['🗳️', 'Todo mundo coloca seus filmes na urna.'],
-    ['📽️', 'O projetor gira e escolhe 1 filme na sorte.'],
-    ['🤝', 'Quem teve o filme escolhido dá espaço para os outros na próxima sessão.'],
-  ];
-  static readonly transparency = [
-    'Não existe truque escondido: o aplicativo não favorece ninguém nos bastidores.',
-    'O único momento de sorte é o giro da película. Todo o resto segue sempre a mesma regra.',
-    'Na Urna Fixa, ninguém cede mais vagas do que tem. Elas vão primeiro para quem está com menos.',
-  ];
-  static readonly couple = 'Casal';
-  static readonly trioFixed = 'Trio em Urna Fixa';
-  static readonly trioFree = 'Trio em Teto Livre';
+  private static readonly spiritIcons = ['🗳️', '📽️', '🤝'];
+  static get title(): string {
+    return ActiveLocale.messages.help.title;
+  }
+  static get tabs(): string[] {
+    return ActiveLocale.messages.help.tabs;
+  }
+  static get transparency(): string[] {
+    return ActiveLocale.messages.help.transparency;
+  }
+  static get couple(): string {
+    return ActiveLocale.messages.help.couple;
+  }
+  static get trioFixed(): string {
+    return ActiveLocale.messages.help.trioFixed;
+  }
+  static get trioFree(): string {
+    return ActiveLocale.messages.help.trioFree;
+  }
+
+  static get spirit(): [string, string][] {
+    return ActiveLocale.messages.help.spirit.map((text, index) => [HelpText.spiritIcons[index]!, text]);
+  }
+
+  static get people(): string[] {
+    return ActiveLocale.messages.help.people;
+  }
 
   static session(position: number): string {
-    return `Sábado ${position}`;
+    return Template.fill(ActiveLocale.messages.help.session, { count: position });
   }
 
   static total(count: number): string {
-    return `${count} na urna`;
+    return Template.fill(ActiveLocale.messages.help.total, { count });
   }
 
   static wins(name: string): string {
-    return `O filme de ${name} é sorteado!`;
+    return Template.fill(ActiveLocale.messages.help.wins, { name });
   }
 }

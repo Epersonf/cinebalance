@@ -27,7 +27,14 @@
     @apply inline-flex size-6 cursor-help items-center justify-center rounded-full border border-gold/50 text-xs font-bold text-gold;
   }
   .bubble {
-    @apply absolute top-8 right-0 z-20 w-56 rounded-xl bg-cream p-3 text-left text-sm font-normal whitespace-normal text-velvet shadow-2xl;
+    @apply absolute top-8 end-0 z-20 w-56 rounded-xl bg-cream p-3 text-start text-sm font-normal whitespace-normal text-velvet shadow-2xl;
     animation: pop 0.2s ease-out;
   }
+
+  .locale-select {
+    @apply flex items-center gap-2 rounded-full border border-gold/40 px-3 py-1 text-sm;
+  }
+  .locale-select select { @apply cursor-pointer bg-transparent text-cream outline-none; }
+  .locale-select option { @apply bg-velvet text-cream; }
+  .locale-select:focus-within { @apply border-gold; }
 }

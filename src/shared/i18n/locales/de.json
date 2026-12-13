@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "Deutsch",
+    "tag": "de-DE",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "Zurück",
+    "close": "Schließen",
+    "hint": "Tipp",
+    "howItWorks": "Wie funktioniert das?",
+    "saveFailed": "Speichern im Browser fehlgeschlagen. Exportiere ein Backup und schaffe Platz.",
+    "language": "Sprache"
+  },
+  "errors": {
+    "blank-title": "Gib den Filmtitel ein.",
+    "no-free-slot": "Deine Plätze für diese Runde sind schon voll.",
+    "incomplete-urn": "Die Urne ist noch nicht vollständig.",
+    "unknown-participant": "Teilnehmer nicht gefunden.",
+    "blank-pool-name": "Gib der Gruppe einen Namen.",
+    "blank-member-name": "Jede Person braucht einen Namen.",
+    "duplicate-name": "Zwei Teilnehmer haben denselben Namen.",
+    "participant-count": "Die Gruppe braucht 2 bis 8 Personen.",
+    "invalid-quota": "Wähle die Anzahl Filme pro Person."
+  },
+  "home": {
+    "title": "Meine Filmabende",
+    "tagline": "Filmverlosung mit Kinokassen-Gerechtigkeit",
+    "empty": "Der Saal ist leer. Lege die erste Gruppe an, um die Kasse zu öffnen!",
+    "create": "Neuer Filmabend",
+    "remove": "Löschen",
+    "confirmRemove": "Wirklich löschen?",
+    "export": "Backup exportieren",
+    "import": "Backup importieren",
+    "imported": "Backup importiert!",
+    "invalidBackup": "Diese Datei ist kein gültiges Backup.",
+    "sessions": "Abende bisher: {count}"
+  },
+  "wizard": {
+    "steps": [
+      "Identität",
+      "Besetzung",
+      "Urnenregeln"
+    ],
+    "poolName": "Gruppenname",
+    "icon": "Symbol",
+    "color": "Akzentfarbe",
+    "rules": "Hausregeln (optional)",
+    "rulesHint": "Z. B. keine Wiederholungen; höchstens 2,5 Stunden",
+    "addMember": "Person hinzufügen",
+    "removeMember": "Person entfernen",
+    "takePhoto": "Foto aufnehmen",
+    "uploadPhoto": "Foto hochladen",
+    "photoFailed": "Das Bild konnte nicht gelesen werden.",
+    "next": "Weiter",
+    "finish": "Kasse öffnen",
+    "fixedUrn": "Feste Urne",
+    "fixedUrnHint": "Der Filmstapel bleibt immer gleich groß! Wer gewinnt, gibt Marken an die anderen weiter, die nächstes Mal mehr wählen.",
+    "freeCap": "Freies Limit",
+    "freeCapHint": "Alle können mit beliebig vielen Filmen starten. Wer gewinnt, hat nächstes Mal 1 Platz weniger; die anderen erhalten 1 zurück, bis zum Limit.",
+    "quota": "Filme pro Person",
+    "preview": "So läuft es mit eurer Besetzung",
+    "memberName": "Name von Person {count}"
+  },
+  "urn": {
+    "title": "Urnenraum",
+    "movie": "Filmtitel",
+    "add": "In die Urne legen",
+    "remove": "Aus der Urne nehmen",
+    "alreadyDrawn": "Dieser Film wurde schon gezogen!",
+    "benched": "Warteschlange (diese Runde nicht dabei)",
+    "confer": "Urne prüfen",
+    "history": "Verlauf",
+    "rules": "Gruppenregeln",
+    "restBadge": "0 Plätze",
+    "restFree": "Verdiente Pause! Nach mehreren Siegen in Folge setzt du diese Urne aus und bekommst nächstes Mal 1 Platz zurück.",
+    "restFixed": "Verdiente Pause! Du setzt diese Urne aus und bist als Erstes an der Reihe, einen Platz zurückzubekommen.",
+    "slots": "{used}/{count} Plätze",
+    "ceded": "Du hast die letzte Ziehung gewonnen und Plätze abgegeben ({count}), damit die anderen bessere Chancen haben.",
+    "gained": "Zusätzliche Plätze seit der letzten Ziehung: {count}.",
+    "unchanged": "Das sind deine Plätze für diese Runde."
+  },
+  "draw": {
+    "conferenceTitle": "Gemeinsame Kontrolle",
+    "conferenceHint": "Zeig allen den Bildschirm, bevor der Projektor läuft! So bestätigen alle, dass die Filme in der Urne stimmen.",
+    "confirm": "Alle haben die Urne geprüft!",
+    "roll": "Projektor starten",
+    "rolling": "Läuft…",
+    "skip": "Animation überspringen",
+    "winner": "Und der Film ist",
+    "nextRound": "Plätze für das nächste Treffen",
+    "done": "Zurück zur Urne",
+    "pickedBy": "Vorgeschlagen von {name}"
+  },
+  "history": {
+    "title": "Bereits gezeigte Filme",
+    "empty": "Noch kein Filmabend. Der Projektor wartet!"
+  },
+  "help": {
+    "title": "Wie bleibt die Urne gerecht?",
+    "tabs": [
+      "Die Idee",
+      "Echtes Beispiel",
+      "Transparenz"
+    ],
+    "spirit": [
+      "Alle legen ihre Filme in die Urne.",
+      "Der Projektor dreht sich und lost 1 Film aus.",
+      "Wessen Film gewählt wurde, macht nächstes Mal Platz für die anderen."
+    ],
+    "transparency": [
+      "Kein versteckter Trick: Die App bevorzugt niemanden hinter den Kulissen.",
+      "Glück gibt es nur beim Lauf der Filmrolle. Alles andere folgt immer derselben Regel.",
+      "In der Festen Urne gibt niemand mehr Plätze ab, als er hat. Sie gehen zuerst an die mit den wenigsten."
+    ],
+    "people": [
+      "Anna",
+      "Ben",
+      "Clara"
+    ],
+    "couple": "Paar",
+    "trioFixed": "Trio mit Fester Urne",
+    "trioFree": "Trio mit Freiem Limit",
+    "session": "Abend {count}",
+    "total": "{count} in der Urne",
+    "wins": "Der Film von {name} wird gezogen!"
+  }
+}

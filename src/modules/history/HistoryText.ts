@@ -1,4 +1,10 @@
+import { ActiveLocale } from '../../shared/i18n/ActiveLocale';
+
 export class HistoryText {
-  static readonly title = 'Filmes já exibidos';
-  static readonly empty = 'Nenhuma sessão ainda. O projetor está esperando!';
+  static get title(): string {
+    return ActiveLocale.messages.history.title;
+  }
+  static get empty(): string {
+    return ActiveLocale.messages.history.empty;
+  }
 }

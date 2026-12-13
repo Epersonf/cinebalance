@@ -1,16 +1,36 @@
+import { ActiveLocale } from '../../shared/i18n/ActiveLocale';
+import { Template } from '../../shared/i18n/Template';
+
 export class DrawText {
-  static readonly conferenceTitle = 'Conferência coletiva';
-  static readonly conferenceHint =
-    'Mostre a tela para todo mundo antes de rodar o projetor! Assim todos confirmam que os filmes da urna estão certos.';
-  static readonly confirm = 'Todos conferiram a urna!';
-  static readonly roll = 'Rodar o projetor';
-  static readonly rolling = 'Projetando…';
-  static readonly skip = 'Pular animação';
-  static readonly winner = 'E o filme da noite é';
-  static readonly nextRound = 'Vagas para o próximo encontro';
-  static readonly done = 'Voltar à urna';
+  static get conferenceTitle(): string {
+    return ActiveLocale.messages.draw.conferenceTitle;
+  }
+  static get conferenceHint(): string {
+    return ActiveLocale.messages.draw.conferenceHint;
+  }
+  static get confirm(): string {
+    return ActiveLocale.messages.draw.confirm;
+  }
+  static get roll(): string {
+    return ActiveLocale.messages.draw.roll;
+  }
+  static get rolling(): string {
+    return ActiveLocale.messages.draw.rolling;
+  }
+  static get skip(): string {
+    return ActiveLocale.messages.draw.skip;
+  }
+  static get winner(): string {
+    return ActiveLocale.messages.draw.winner;
+  }
+  static get nextRound(): string {
+    return ActiveLocale.messages.draw.nextRound;
+  }
+  static get done(): string {
+    return ActiveLocale.messages.draw.done;
+  }
 
   static pickedBy(name: string): string {
-    return `Indicado por ${name}`;
+    return Template.fill(ActiveLocale.messages.draw.pickedBy, { name });
   }
 }

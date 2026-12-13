@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "Português",
+    "tag": "pt-BR",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "Voltar",
+    "close": "Fechar",
+    "hint": "Dica",
+    "howItWorks": "Como funciona?",
+    "saveFailed": "Não foi possível salvar no navegador. Exporte um backup e libere espaço.",
+    "language": "Idioma"
+  },
+  "errors": {
+    "blank-title": "Escreva o nome do filme.",
+    "no-free-slot": "Suas vagas desta rodada já estão cheias.",
+    "incomplete-urn": "A urna ainda não está completa.",
+    "unknown-participant": "Participante não encontrado.",
+    "blank-pool-name": "Dê um nome ao grupo.",
+    "blank-member-name": "Todo mundo precisa de um nome.",
+    "duplicate-name": "Há dois participantes com o mesmo nome.",
+    "participant-count": "O grupo precisa ter de 2 a 8 pessoas.",
+    "invalid-quota": "Escolha a quantidade de filmes por pessoa."
+  },
+  "home": {
+    "title": "Minhas sessões",
+    "tagline": "Sorteio de filmes com justiça de bilheteria",
+    "empty": "A sala está vazia. Crie o primeiro grupo para abrir a bilheteria!",
+    "create": "Nova sessão",
+    "remove": "Excluir",
+    "confirmRemove": "Excluir mesmo?",
+    "export": "Exportar backup",
+    "import": "Importar backup",
+    "imported": "Backup importado!",
+    "invalidBackup": "Esse arquivo não é um backup válido.",
+    "sessions": "Sessões realizadas: {count}"
+  },
+  "wizard": {
+    "steps": [
+      "Identidade",
+      "Elenco",
+      "Regras da urna"
+    ],
+    "poolName": "Nome do grupo",
+    "icon": "Ícone",
+    "color": "Cor de destaque",
+    "rules": "Regras combinadas (opcional)",
+    "rulesHint": "Ex.: nada de repetir filme; duração máxima de 2h30",
+    "addMember": "Adicionar pessoa",
+    "removeMember": "Remover pessoa",
+    "takePhoto": "Tirar foto",
+    "uploadPhoto": "Enviar foto",
+    "photoFailed": "Não consegui ler essa imagem.",
+    "next": "Continuar",
+    "finish": "Abrir a bilheteria",
+    "fixedUrn": "Urna Fixa",
+    "fixedUrnHint": "O tamanho da pilha de filmes nunca muda! Quem vence passa suas fichas direto para os outros escolherem mais na próxima sessão.",
+    "freeCap": "Teto Livre",
+    "freeCapHint": "Cada um pode começar com quantos filmes quiser. Quem ganha tira 1 filme seu da próxima sessão; quem não ganhou recupera 1 vaga até voltar ao limite.",
+    "quota": "Filmes por pessoa",
+    "preview": "Como vai funcionar com o seu elenco",
+    "memberName": "Nome da pessoa {count}"
+  },
+  "urn": {
+    "title": "Sala da Urna",
+    "movie": "Nome do filme",
+    "add": "Pôr na urna",
+    "remove": "Tirar da urna",
+    "alreadyDrawn": "Esse filme já foi sorteado antes!",
+    "benched": "Na fila (fora desta rodada)",
+    "confer": "Conferir a urna",
+    "history": "Histórico",
+    "rules": "Regras do grupo",
+    "restBadge": "0 vagas",
+    "restFree": "Descanso merecido! Como você venceu seguidas vezes, fica de fora desta urna e já ganha 1 vaga de volta na próxima sessão.",
+    "restFixed": "Descanso merecido! Você fica de fora desta urna e está na frente da fila para ganhar vaga de volta.",
+    "slots": "{used}/{count} vagas",
+    "ceded": "Você ganhou o último sorteio e cedeu vagas ({count}) para dar mais chance aos outros.",
+    "gained": "Você ganhou vagas extras depois do último sorteio: {count}.",
+    "unchanged": "Estas são as suas vagas desta rodada."
+  },
+  "draw": {
+    "conferenceTitle": "Conferência coletiva",
+    "conferenceHint": "Mostre a tela para todo mundo antes de rodar o projetor! Assim todos confirmam que os filmes da urna estão certos.",
+    "confirm": "Todos conferiram a urna!",
+    "roll": "Rodar o projetor",
+    "rolling": "Projetando…",
+    "skip": "Pular animação",
+    "winner": "E o filme da vez é",
+    "nextRound": "Vagas para o próximo encontro",
+    "done": "Voltar à urna",
+    "pickedBy": "Indicado por {name}"
+  },
+  "history": {
+    "title": "Filmes já exibidos",
+    "empty": "Nenhuma sessão ainda. O projetor está esperando!"
+  },
+  "help": {
+    "title": "Como funciona a justiça da urna?",
+    "tabs": [
+      "O espírito da coisa",
+      "Exemplo real",
+      "Transparência"
+    ],
+    "spirit": [
+      "Todo mundo coloca seus filmes na urna.",
+      "O projetor gira e escolhe 1 filme na sorte.",
+      "Quem teve o filme escolhido dá espaço para os outros na próxima sessão."
+    ],
+    "transparency": [
+      "Não existe truque escondido: o aplicativo não favorece ninguém nos bastidores.",
+      "O único momento de sorte é o giro da película. Todo o resto segue sempre a mesma regra.",
+      "Na Urna Fixa, ninguém cede mais vagas do que tem. Elas vão primeiro para quem está com menos."
+    ],
+    "people": [
+      "Ana",
+      "Bruno",
+      "Carla"
+    ],
+    "couple": "Casal",
+    "trioFixed": "Trio em Urna Fixa",
+    "trioFree": "Trio em Teto Livre",
+    "session": "Sessão {count}",
+    "total": "{count} na urna",
+    "wins": "O filme de {name} é sorteado!"
+  }
+}

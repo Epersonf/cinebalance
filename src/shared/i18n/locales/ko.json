@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "한국어",
+    "tag": "ko-KR",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "뒤로",
+    "close": "닫기",
+    "hint": "도움말",
+    "howItWorks": "어떻게 작동하나요?",
+    "saveFailed": "브라우저에 저장하지 못했습니다. 백업을 내보내고 공간을 확보하세요.",
+    "language": "언어"
+  },
+  "errors": {
+    "blank-title": "영화 제목을 입력하세요.",
+    "no-free-slot": "이번 라운드의 자리가 이미 찼습니다.",
+    "incomplete-urn": "추첨함이 아직 다 차지 않았습니다.",
+    "unknown-participant": "참가자를 찾을 수 없습니다.",
+    "blank-pool-name": "그룹 이름을 정해 주세요.",
+    "blank-member-name": "모두에게 이름이 필요합니다.",
+    "duplicate-name": "이름이 같은 참가자가 있습니다.",
+    "participant-count": "그룹은 2~8명이어야 합니다.",
+    "invalid-quota": "1인당 영화 수를 선택하세요."
+  },
+  "home": {
+    "title": "나의 상영회",
+    "tagline": "매표소처럼 공정한 영화 추첨",
+    "empty": "상영관이 비어 있어요. 첫 그룹을 만들어 매표소를 여세요!",
+    "create": "새 상영회",
+    "remove": "삭제",
+    "confirmRemove": "정말 삭제할까요?",
+    "export": "백업 내보내기",
+    "import": "백업 가져오기",
+    "imported": "백업을 가져왔습니다!",
+    "invalidBackup": "올바른 백업 파일이 아닙니다.",
+    "sessions": "진행한 상영회: {count}"
+  },
+  "wizard": {
+    "steps": [
+      "기본 정보",
+      "출연진",
+      "추첨함 규칙"
+    ],
+    "poolName": "그룹 이름",
+    "icon": "아이콘",
+    "color": "대표 색상",
+    "rules": "약속한 규칙 (선택)",
+    "rulesHint": "예: 같은 영화 금지, 상영 시간 최대 2시간 30분",
+    "addMember": "사람 추가",
+    "removeMember": "사람 삭제",
+    "takePhoto": "사진 찍기",
+    "uploadPhoto": "사진 올리기",
+    "photoFailed": "이 이미지를 읽을 수 없습니다.",
+    "next": "계속",
+    "finish": "매표소 열기",
+    "fixedUrn": "고정 추첨함",
+    "fixedUrnHint": "영화 더미의 크기는 변하지 않아요! 당첨자의 자리는 다른 사람에게 넘어가 다음에 더 고를 수 있어요.",
+    "freeCap": "자유 상한",
+    "freeCapHint": "원하는 만큼으로 시작할 수 있어요. 당첨자는 다음 회에 1자리가 줄고, 나머지는 상한까지 1자리를 되찾아요.",
+    "quota": "1인당 영화 수",
+    "preview": "우리 출연진이라면 이렇게 됩니다",
+    "memberName": "{count}번째 사람 이름"
+  },
+  "urn": {
+    "title": "추첨함 방",
+    "movie": "영화 제목",
+    "add": "추첨함에 넣기",
+    "remove": "추첨함에서 빼기",
+    "alreadyDrawn": "이미 당첨됐던 영화예요!",
+    "benched": "대기 중 (이번 라운드 제외)",
+    "confer": "추첨함 확인",
+    "history": "기록",
+    "rules": "그룹 규칙",
+    "restBadge": "0자리",
+    "restFree": "푹 쉬세요! 연속으로 당첨되어 이번에는 빠지고 다음 회에 1자리를 되찾아요.",
+    "restFixed": "푹 쉬세요! 이번에는 빠지고 가장 먼저 자리를 되찾아요.",
+    "slots": "{used}/{count}자리",
+    "ceded": "지난 추첨에 당첨되어 다른 사람을 위해 {count}자리를 양보했어요.",
+    "gained": "지난 추첨 후 {count}자리를 더 받았어요.",
+    "unchanged": "이번 라운드의 자리입니다."
+  },
+  "draw": {
+    "conferenceTitle": "함께 확인하기",
+    "conferenceHint": "영사기를 돌리기 전에 모두에게 화면을 보여 주세요! 추첨함의 영화가 맞는지 함께 확인해요.",
+    "confirm": "모두 추첨함을 확인했어요!",
+    "roll": "영사기 돌리기",
+    "rolling": "상영 중…",
+    "skip": "애니메이션 건너뛰기",
+    "winner": "이번 영화는",
+    "nextRound": "다음 모임의 자리",
+    "done": "추첨함으로 돌아가기",
+    "pickedBy": "{name} 추천"
+  },
+  "history": {
+    "title": "상영한 영화",
+    "empty": "아직 상영회가 없어요. 영사기가 기다려요!"
+  },
+  "help": {
+    "title": "추첨함은 어떻게 공정한가요?",
+    "tabs": [
+      "기본 원리",
+      "실제 예시",
+      "투명성"
+    ],
+    "spirit": [
+      "모두가 영화를 추첨함에 넣어요.",
+      "영사기가 돌며 영화 1편을 무작위로 골라요.",
+      "영화가 뽑힌 사람은 다음 회에 다른 사람에게 자리를 양보해요."
+    ],
+    "transparency": [
+      "숨은 속임수는 없어요. 앱은 누구도 편들지 않아요.",
+      "운이 작용하는 순간은 필름이 돌 때뿐이에요. 나머지는 늘 같은 규칙을 따라요.",
+      "고정 추첨함에서는 가진 것보다 많이 양보하지 않아요. 자리는 가장 적은 사람부터 받아요."
+    ],
+    "people": [
+      "지민",
+      "준호",
+      "서연"
+    ],
+    "couple": "두 사람",
+    "trioFixed": "3인 고정 추첨함",
+    "trioFree": "3인 자유 상한",
+    "session": "{count}회차",
+    "total": "추첨함에 {count}편",
+    "wins": "{name}의 영화가 뽑혔어요!"
+  }
+}

@@ -1,27 +1,66 @@
+import { ActiveLocale } from '../../shared/i18n/ActiveLocale';
+import { Template } from '../../shared/i18n/Template';
+
 export class WizardText {
-  static readonly steps = ['Identidade', 'Elenco', 'Regras da urna'];
-  static readonly poolName = 'Nome do grupo';
-  static readonly icon = 'Ícone';
-  static readonly color = 'Cor de destaque';
-  static readonly rules = 'Regras combinadas (opcional)';
-  static readonly rulesHint = 'Ex.: nada de repetir filme; duração máxima de 2h30';
-  static readonly addMember = 'Adicionar pessoa';
-  static readonly removeMember = 'Remover pessoa';
-  static readonly takePhoto = 'Tirar foto';
-  static readonly uploadPhoto = 'Enviar foto';
-  static readonly photoFailed = 'Não consegui ler essa imagem.';
-  static readonly next = 'Continuar';
-  static readonly finish = 'Abrir a bilheteria';
-  static readonly fixedUrn = 'Urna Fixa';
-  static readonly fixedUrnHint =
-    'O tamanho da pilha de filmes nunca muda! Quem vence passa suas fichas direto para os outros escolherem mais na semana que vem.';
-  static readonly freeCap = 'Teto Livre';
-  static readonly freeCapHint =
-    'Cada um pode começar com quantos filmes quiser. Quem ganha tira 1 filme seu da próxima sessão; quem não ganhou recupera 1 vaga até voltar ao limite.';
-  static readonly quota = 'Filmes por pessoa';
-  static readonly preview = 'Como vai funcionar com o seu elenco';
+  static get steps(): string[] {
+    return ActiveLocale.messages.wizard.steps;
+  }
+  static get poolName(): string {
+    return ActiveLocale.messages.wizard.poolName;
+  }
+  static get icon(): string {
+    return ActiveLocale.messages.wizard.icon;
+  }
+  static get color(): string {
+    return ActiveLocale.messages.wizard.color;
+  }
+  static get rules(): string {
+    return ActiveLocale.messages.wizard.rules;
+  }
+  static get rulesHint(): string {
+    return ActiveLocale.messages.wizard.rulesHint;
+  }
+  static get addMember(): string {
+    return ActiveLocale.messages.wizard.addMember;
+  }
+  static get removeMember(): string {
+    return ActiveLocale.messages.wizard.removeMember;
+  }
+  static get takePhoto(): string {
+    return ActiveLocale.messages.wizard.takePhoto;
+  }
+  static get uploadPhoto(): string {
+    return ActiveLocale.messages.wizard.uploadPhoto;
+  }
+  static get photoFailed(): string {
+    return ActiveLocale.messages.wizard.photoFailed;
+  }
+  static get next(): string {
+    return ActiveLocale.messages.wizard.next;
+  }
+  static get finish(): string {
+    return ActiveLocale.messages.wizard.finish;
+  }
+  static get fixedUrn(): string {
+    return ActiveLocale.messages.wizard.fixedUrn;
+  }
+  static get fixedUrnHint(): string {
+    return ActiveLocale.messages.wizard.fixedUrnHint;
+  }
+  static get freeCap(): string {
+    return ActiveLocale.messages.wizard.freeCap;
+  }
+  static get freeCapHint(): string {
+    return ActiveLocale.messages.wizard.freeCapHint;
+  }
+  static get quota(): string {
+    return ActiveLocale.messages.wizard.quota;
+  }
+  static get preview(): string {
+    return ActiveLocale.messages.wizard.preview;
+  }
 
   static memberName(position: number): string {
-    return `Nome da pessoa ${position}`;
+    return Template.fill(ActiveLocale.messages.wizard.memberName, { count: position });
   }
 }

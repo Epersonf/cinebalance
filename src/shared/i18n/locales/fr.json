@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "Français",
+    "tag": "fr-FR",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "Retour",
+    "close": "Fermer",
+    "hint": "Astuce",
+    "howItWorks": "Comment ça marche ?",
+    "saveFailed": "Impossible d'enregistrer dans le navigateur. Exportez une sauvegarde et libérez de l'espace.",
+    "language": "Langue"
+  },
+  "errors": {
+    "blank-title": "Saisissez le titre du film.",
+    "no-free-slot": "Vos places pour ce tour sont déjà prises.",
+    "incomplete-urn": "L'urne n'est pas encore complète.",
+    "unknown-participant": "Participant introuvable.",
+    "blank-pool-name": "Donnez un nom au groupe.",
+    "blank-member-name": "Chacun doit avoir un nom.",
+    "duplicate-name": "Deux participants portent le même nom.",
+    "participant-count": "Le groupe doit compter de 2 à 8 personnes.",
+    "invalid-quota": "Choisissez le nombre de films par personne."
+  },
+  "home": {
+    "title": "Mes séances",
+    "tagline": "Un tirage de films avec la justice du guichet",
+    "empty": "La salle est vide. Créez le premier groupe pour ouvrir le guichet !",
+    "create": "Nouvelle séance",
+    "remove": "Supprimer",
+    "confirmRemove": "Vraiment supprimer ?",
+    "export": "Exporter une sauvegarde",
+    "import": "Importer une sauvegarde",
+    "imported": "Sauvegarde importée !",
+    "invalidBackup": "Ce fichier n'est pas une sauvegarde valide.",
+    "sessions": "Séances réalisées : {count}"
+  },
+  "wizard": {
+    "steps": [
+      "Identité",
+      "Distribution",
+      "Règles de l'urne"
+    ],
+    "poolName": "Nom du groupe",
+    "icon": "Icône",
+    "color": "Couleur principale",
+    "rules": "Règles du groupe (facultatif)",
+    "rulesHint": "Ex. : pas de film répété ; 2h30 maximum",
+    "addMember": "Ajouter une personne",
+    "removeMember": "Retirer la personne",
+    "takePhoto": "Prendre une photo",
+    "uploadPhoto": "Envoyer une photo",
+    "photoFailed": "Impossible de lire cette image.",
+    "next": "Continuer",
+    "finish": "Ouvrir le guichet",
+    "fixedUrn": "Urne Fixe",
+    "fixedUrnHint": "La pile de films ne change jamais de taille ! Le gagnant passe ses jetons aux autres, qui en choisissent plus à la prochaine séance.",
+    "freeCap": "Plafond Libre",
+    "freeCapHint": "Chacun peut commencer avec autant de films qu'il veut. Le gagnant a 1 place de moins à la séance suivante ; les autres en récupèrent 1 jusqu'à la limite.",
+    "quota": "Films par personne",
+    "preview": "Comment cela se passera avec votre distribution",
+    "memberName": "Nom de la personne {count}"
+  },
+  "urn": {
+    "title": "Salle de l'Urne",
+    "movie": "Titre du film",
+    "add": "Mettre dans l'urne",
+    "remove": "Retirer de l'urne",
+    "alreadyDrawn": "Ce film a déjà été tiré !",
+    "benched": "En attente (hors de ce tour)",
+    "confer": "Vérifier l'urne",
+    "history": "Historique",
+    "rules": "Règles du groupe",
+    "restBadge": "0 place",
+    "restFree": "Repos bien mérité ! Après plusieurs victoires d'affilée, vous restez hors de cette urne et récupérez 1 place à la prochaine séance.",
+    "restFixed": "Repos bien mérité ! Vous restez hors de cette urne et êtes en tête pour récupérer une place.",
+    "slots": "{used}/{count} places",
+    "ceded": "Vous avez gagné le dernier tirage et cédé des places ({count}) pour donner plus de chances aux autres.",
+    "gained": "Places supplémentaires gagnées après le dernier tirage : {count}.",
+    "unchanged": "Voici vos places pour ce tour."
+  },
+  "draw": {
+    "conferenceTitle": "Vérification en groupe",
+    "conferenceHint": "Montrez l'écran à tout le monde avant de lancer le projecteur ! Chacun confirme ainsi que les films de l'urne sont les bons.",
+    "confirm": "Tout le monde a vérifié l'urne !",
+    "roll": "Lancer le projecteur",
+    "rolling": "Projection…",
+    "skip": "Passer l'animation",
+    "winner": "Et le film retenu est",
+    "nextRound": "Places pour la prochaine rencontre",
+    "done": "Retour à l'urne",
+    "pickedBy": "Proposé par {name}"
+  },
+  "history": {
+    "title": "Films déjà projetés",
+    "empty": "Aucune séance pour l'instant. Le projecteur attend !"
+  },
+  "help": {
+    "title": "Comment l'urne reste-t-elle juste ?",
+    "tabs": [
+      "L'esprit",
+      "Exemple concret",
+      "Transparence"
+    ],
+    "spirit": [
+      "Chacun met ses films dans l'urne.",
+      "Le projecteur tourne et tire 1 film au sort.",
+      "Celui dont le film est choisi laisse de la place aux autres à la séance suivante."
+    ],
+    "transparency": [
+      "Aucune astuce cachée : l'application ne favorise personne en coulisses.",
+      "Le seul moment de hasard est le défilement de la pellicule. Tout le reste suit toujours la même règle.",
+      "Dans l'Urne Fixe, personne ne cède plus de places qu'il n'en a. Elles vont d'abord à ceux qui en ont le moins."
+    ],
+    "people": [
+      "Anna",
+      "Bruno",
+      "Chloé"
+    ],
+    "couple": "Couple",
+    "trioFixed": "Trio en Urne Fixe",
+    "trioFree": "Trio en Plafond Libre",
+    "session": "Séance {count}",
+    "total": "{count} dans l'urne",
+    "wins": "Le film de {name} est tiré au sort !"
+  }
+}

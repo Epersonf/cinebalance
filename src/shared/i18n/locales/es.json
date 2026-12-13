@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "Español",
+    "tag": "es-ES",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "Volver",
+    "close": "Cerrar",
+    "hint": "Pista",
+    "howItWorks": "¿Cómo funciona?",
+    "saveFailed": "No se pudo guardar en el navegador. Exporta una copia y libera espacio.",
+    "language": "Idioma"
+  },
+  "errors": {
+    "blank-title": "Escribe el título de la película.",
+    "no-free-slot": "Tus cupos de esta ronda ya están llenos.",
+    "incomplete-urn": "La urna todavía no está completa.",
+    "unknown-participant": "Participante no encontrado.",
+    "blank-pool-name": "Ponle un nombre al grupo.",
+    "blank-member-name": "Todos necesitan un nombre.",
+    "duplicate-name": "Hay dos participantes con el mismo nombre.",
+    "participant-count": "El grupo necesita de 2 a 8 personas.",
+    "invalid-quota": "Elige cuántas películas por persona."
+  },
+  "home": {
+    "title": "Mis sesiones",
+    "tagline": "Sorteo de películas con justicia de taquilla",
+    "empty": "La sala está vacía. ¡Crea el primer grupo para abrir la taquilla!",
+    "create": "Nueva sesión",
+    "remove": "Eliminar",
+    "confirmRemove": "¿Eliminar de verdad?",
+    "export": "Exportar copia",
+    "import": "Importar copia",
+    "imported": "¡Copia importada!",
+    "invalidBackup": "Este archivo no es una copia válida.",
+    "sessions": "Sesiones realizadas: {count}"
+  },
+  "wizard": {
+    "steps": [
+      "Identidad",
+      "Reparto",
+      "Reglas de la urna"
+    ],
+    "poolName": "Nombre del grupo",
+    "icon": "Icono",
+    "color": "Color destacado",
+    "rules": "Reglas acordadas (opcional)",
+    "rulesHint": "Ej.: sin repetir películas; máximo 2h30",
+    "addMember": "Añadir persona",
+    "removeMember": "Quitar persona",
+    "takePhoto": "Hacer foto",
+    "uploadPhoto": "Subir foto",
+    "photoFailed": "No pude leer esa imagen.",
+    "next": "Continuar",
+    "finish": "Abrir la taquilla",
+    "fixedUrn": "Urna Fija",
+    "fixedUrnHint": "¡La pila de películas nunca cambia de tamaño! Quien gana pasa sus fichas a los demás, que eligen más en la próxima sesión.",
+    "freeCap": "Tope Libre",
+    "freeCapHint": "Cada uno puede empezar con las películas que quiera. Quien gana tiene 1 cupo menos la próxima sesión; los demás recuperan 1 hasta el límite.",
+    "quota": "Películas por persona",
+    "preview": "Cómo funcionará con tu reparto",
+    "memberName": "Nombre de la persona {count}"
+  },
+  "urn": {
+    "title": "Sala de la Urna",
+    "movie": "Título de la película",
+    "add": "Meter en la urna",
+    "remove": "Sacar de la urna",
+    "alreadyDrawn": "¡Esa película ya fue sorteada!",
+    "benched": "En espera (fuera de esta ronda)",
+    "confer": "Revisar la urna",
+    "history": "Historial",
+    "rules": "Reglas del grupo",
+    "restBadge": "0 cupos",
+    "restFree": "¡Descanso merecido! Ganaste varias veces seguidas, así que quedas fuera de esta urna y recuperas 1 cupo en la próxima sesión.",
+    "restFixed": "¡Descanso merecido! Quedas fuera de esta urna y eres el primero en la fila para recuperar un cupo.",
+    "slots": "{used}/{count} cupos",
+    "ceded": "Ganaste el último sorteo y cediste cupos ({count}) para dar más opciones a los demás.",
+    "gained": "Ganaste cupos extra tras el último sorteo: {count}.",
+    "unchanged": "Estos son tus cupos de esta ronda."
+  },
+  "draw": {
+    "conferenceTitle": "Revisión en grupo",
+    "conferenceHint": "¡Muestra la pantalla a todos antes de encender el proyector! Así todos confirman que las películas de la urna son correctas.",
+    "confirm": "¡Todos revisaron la urna!",
+    "roll": "Encender el proyector",
+    "rolling": "Proyectando…",
+    "skip": "Saltar animación",
+    "winner": "Y la película elegida es",
+    "nextRound": "Cupos para el próximo encuentro",
+    "done": "Volver a la urna",
+    "pickedBy": "Propuesta por {name}"
+  },
+  "history": {
+    "title": "Películas ya proyectadas",
+    "empty": "Aún no hay sesiones. ¡El proyector está esperando!"
+  },
+  "help": {
+    "title": "¿Cómo funciona la justicia de la urna?",
+    "tabs": [
+      "La idea",
+      "Ejemplo real",
+      "Transparencia"
+    ],
+    "spirit": [
+      "Todos meten sus películas en la urna.",
+      "El proyector gira y elige 1 película al azar.",
+      "Quien vio elegida su película deja espacio a los demás en la próxima sesión."
+    ],
+    "transparency": [
+      "No hay trucos ocultos: la aplicación no favorece a nadie entre bastidores.",
+      "El único momento de suerte es el giro de la cinta. Todo lo demás sigue siempre la misma regla.",
+      "En la Urna Fija nadie cede más cupos de los que tiene. Van primero a quien tiene menos."
+    ],
+    "people": [
+      "Ana",
+      "Bruno",
+      "Carla"
+    ],
+    "couple": "Pareja",
+    "trioFixed": "Trío en Urna Fija",
+    "trioFree": "Trío en Tope Libre",
+    "session": "Sesión {count}",
+    "total": "{count} en la urna",
+    "wins": "¡Sale sorteada la película de {name}!"
+  }
+}

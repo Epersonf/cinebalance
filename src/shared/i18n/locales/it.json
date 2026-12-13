@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "Italiano",
+    "tag": "it-IT",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "Indietro",
+    "close": "Chiudi",
+    "hint": "Suggerimento",
+    "howItWorks": "Come funziona?",
+    "saveFailed": "Impossibile salvare nel browser. Esporta un backup e libera spazio.",
+    "language": "Lingua"
+  },
+  "errors": {
+    "blank-title": "Scrivi il titolo del film.",
+    "no-free-slot": "I tuoi posti per questo turno sono già pieni.",
+    "incomplete-urn": "L'urna non è ancora completa.",
+    "unknown-participant": "Partecipante non trovato.",
+    "blank-pool-name": "Dai un nome al gruppo.",
+    "blank-member-name": "Tutti devono avere un nome.",
+    "duplicate-name": "Ci sono due partecipanti con lo stesso nome.",
+    "participant-count": "Il gruppo deve avere da 2 a 8 persone.",
+    "invalid-quota": "Scegli quanti film a testa."
+  },
+  "home": {
+    "title": "Le mie serate",
+    "tagline": "Sorteggio di film con la giustizia del botteghino",
+    "empty": "La sala è vuota. Crea il primo gruppo per aprire il botteghino!",
+    "create": "Nuova serata",
+    "remove": "Elimina",
+    "confirmRemove": "Eliminare davvero?",
+    "export": "Esporta backup",
+    "import": "Importa backup",
+    "imported": "Backup importato!",
+    "invalidBackup": "Questo file non è un backup valido.",
+    "sessions": "Serate svolte: {count}"
+  },
+  "wizard": {
+    "steps": [
+      "Identità",
+      "Cast",
+      "Regole dell'urna"
+    ],
+    "poolName": "Nome del gruppo",
+    "icon": "Icona",
+    "color": "Colore principale",
+    "rules": "Regole concordate (facoltativo)",
+    "rulesHint": "Es.: niente film ripetuti; massimo 2h30",
+    "addMember": "Aggiungi persona",
+    "removeMember": "Rimuovi persona",
+    "takePhoto": "Scatta foto",
+    "uploadPhoto": "Carica foto",
+    "photoFailed": "Non riesco a leggere questa immagine.",
+    "next": "Continua",
+    "finish": "Apri il botteghino",
+    "fixedUrn": "Urna Fissa",
+    "fixedUrnHint": "La pila dei film non cambia mai! Chi vince passa i suoi gettoni agli altri, che ne scelgono di più la volta successiva.",
+    "freeCap": "Tetto Libero",
+    "freeCapHint": "Ognuno può iniziare con quanti film vuole. Chi vince ha 1 posto in meno la volta successiva; gli altri ne recuperano 1 fino al limite.",
+    "quota": "Film a testa",
+    "preview": "Come andrà con il tuo cast",
+    "memberName": "Nome della persona {count}"
+  },
+  "urn": {
+    "title": "Sala dell'Urna",
+    "movie": "Titolo del film",
+    "add": "Metti nell'urna",
+    "remove": "Togli dall'urna",
+    "alreadyDrawn": "Questo film è già stato estratto!",
+    "benched": "In attesa (fuori da questo turno)",
+    "confer": "Controlla l'urna",
+    "history": "Cronologia",
+    "rules": "Regole del gruppo",
+    "restBadge": "0 posti",
+    "restFree": "Riposo meritato! Hai vinto più volte di fila, quindi salti quest'urna e recuperi 1 posto la prossima volta.",
+    "restFixed": "Riposo meritato! Salti quest'urna e sei il primo in fila per recuperare un posto.",
+    "slots": "{used}/{count} posti",
+    "ceded": "Hai vinto l'ultimo sorteggio e ceduto posti ({count}) per dare più possibilità agli altri.",
+    "gained": "Posti extra ottenuti dopo l'ultimo sorteggio: {count}.",
+    "unchanged": "Questi sono i tuoi posti per questo turno."
+  },
+  "draw": {
+    "conferenceTitle": "Controllo di gruppo",
+    "conferenceHint": "Mostra lo schermo a tutti prima di avviare il proiettore! Così tutti confermano che i film nell'urna sono giusti.",
+    "confirm": "Tutti hanno controllato l'urna!",
+    "roll": "Avvia il proiettore",
+    "rolling": "Proiezione…",
+    "skip": "Salta animazione",
+    "winner": "E il film scelto è",
+    "nextRound": "Posti per il prossimo incontro",
+    "done": "Torna all'urna",
+    "pickedBy": "Proposto da {name}"
+  },
+  "history": {
+    "title": "Film già proiettati",
+    "empty": "Ancora nessuna serata. Il proiettore aspetta!"
+  },
+  "help": {
+    "title": "Come resta giusta l'urna?",
+    "tabs": [
+      "Lo spirito",
+      "Esempio reale",
+      "Trasparenza"
+    ],
+    "spirit": [
+      "Tutti mettono i propri film nell'urna.",
+      "Il proiettore gira e sorteggia 1 film.",
+      "Chi ha avuto il film scelto lascia spazio agli altri la volta successiva."
+    ],
+    "transparency": [
+      "Nessun trucco nascosto: l'app non favorisce nessuno dietro le quinte.",
+      "L'unico momento di fortuna è lo scorrere della pellicola. Tutto il resto segue sempre la stessa regola.",
+      "Nell'Urna Fissa nessuno cede più posti di quanti ne abbia. Vanno prima a chi ne ha meno."
+    ],
+    "people": [
+      "Anna",
+      "Bruno",
+      "Carla"
+    ],
+    "couple": "Coppia",
+    "trioFixed": "Trio con Urna Fissa",
+    "trioFree": "Trio con Tetto Libero",
+    "session": "Serata {count}",
+    "total": "{count} nell'urna",
+    "wins": "Viene estratto il film di {name}!"
+  }
+}

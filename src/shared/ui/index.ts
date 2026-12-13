@@ -5,6 +5,7 @@ export { Button } from './Button';
 export { ButtonVariant } from './ButtonVariant';
 export { Choice } from './Choice';
 export { ChoiceGroup } from './ChoiceGroup';
+export { LocaleSelect } from './LocaleSelect';
 export { Logo } from './Logo';
 export { Confetti } from './Confetti';
 export { ConfirmButton } from './ConfirmButton';

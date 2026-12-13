@@ -1,13 +1,13 @@
 import { Component } from 'react';
+import { ActiveLocale } from '../../shared/i18n/ActiveLocale';
 import { Avatar, Panel, ScreenHeader } from '../../shared/ui';
 import type { MoviePool } from '../pool/domain/MoviePool';
 import { HistoryText } from './HistoryText';
 
 export class HistoryScreen extends Component<{ pool: MoviePool; onBack: () => void }> {
-  private static readonly dates = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'medium' });
-
   override render() {
     const { pool, onBack } = this.props;
+    const dates = new Intl.DateTimeFormat(ActiveLocale.messages.language.tag, { dateStyle: 'medium' });
     return (
       <>
         <ScreenHeader title={HistoryText.title} onBack={onBack} />
@@ -22,7 +22,7 @@ export class HistoryScreen extends Component<{ pool: MoviePool; onBack: () => vo
                   <div className="min-w-0">
                     <p className="title text-xl break-words">{record.movieTitle}</p>
                     <p className="text-sm text-cream/60">
-                      {HistoryScreen.dates.format(new Date(record.drawnAt))} · {person.name}
+                      {dates.format(new Date(record.drawnAt))} · {person.name}
                     </p>
                   </div>
                 </Panel>

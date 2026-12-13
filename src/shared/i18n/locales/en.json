@@ -1,0 +1,128 @@
+{
+  "language": {
+    "name": "English",
+    "tag": "en-US",
+    "direction": "ltr"
+  },
+  "common": {
+    "back": "Back",
+    "close": "Close",
+    "hint": "Tip",
+    "howItWorks": "How does it work?",
+    "saveFailed": "Could not save in this browser. Export a backup and free up some space.",
+    "language": "Language"
+  },
+  "errors": {
+    "blank-title": "Type the movie title.",
+    "no-free-slot": "Your slots for this round are already full.",
+    "incomplete-urn": "The urn is not complete yet.",
+    "unknown-participant": "Participant not found.",
+    "blank-pool-name": "Give the group a name.",
+    "blank-member-name": "Everyone needs a name.",
+    "duplicate-name": "Two participants have the same name.",
+    "participant-count": "The group needs 2 to 8 people.",
+    "invalid-quota": "Choose how many movies each person gets."
+  },
+  "home": {
+    "title": "My sessions",
+    "tagline": "A movie raffle with box-office justice",
+    "empty": "The theater is empty. Create your first group to open the box office!",
+    "create": "New session",
+    "remove": "Delete",
+    "confirmRemove": "Really delete?",
+    "export": "Export backup",
+    "import": "Import backup",
+    "imported": "Backup imported!",
+    "invalidBackup": "This file is not a valid backup.",
+    "sessions": "Sessions held: {count}"
+  },
+  "wizard": {
+    "steps": [
+      "Identity",
+      "Cast",
+      "Urn rules"
+    ],
+    "poolName": "Group name",
+    "icon": "Icon",
+    "color": "Accent color",
+    "rules": "House rules (optional)",
+    "rulesHint": "E.g. no repeated movies; 2h30 at most",
+    "addMember": "Add person",
+    "removeMember": "Remove person",
+    "takePhoto": "Take photo",
+    "uploadPhoto": "Upload photo",
+    "photoFailed": "I could not read that image.",
+    "next": "Continue",
+    "finish": "Open the box office",
+    "fixedUrn": "Fixed Urn",
+    "fixedUrnHint": "The pile of movies never changes size! The winner hands their tokens straight to the others, who pick more next session.",
+    "freeCap": "Free Cap",
+    "freeCapHint": "Everyone can start with as many movies as they like. The winner gets 1 slot less next session; everyone else gets 1 back, up to the limit.",
+    "quota": "Movies per person",
+    "preview": "How it will play out with your cast",
+    "memberName": "Name of person {count}"
+  },
+  "urn": {
+    "title": "Urn Room",
+    "movie": "Movie title",
+    "add": "Put in the urn",
+    "remove": "Take out of the urn",
+    "alreadyDrawn": "This movie has already been drawn!",
+    "benched": "Waiting line (out of this round)",
+    "confer": "Check the urn",
+    "history": "History",
+    "rules": "Group rules",
+    "restBadge": "0 slots",
+    "restFree": "A well-earned rest! You won several times in a row, so you sit this urn out and get 1 slot back next session.",
+    "restFixed": "A well-earned rest! You sit this urn out and are first in line to get a slot back.",
+    "slots": "{used}/{count} slots",
+    "ceded": "You won the last draw and gave up slots ({count}) to give the others a better chance.",
+    "gained": "You gained extra slots after the last draw: {count}.",
+    "unchanged": "These are your slots for this round."
+  },
+  "draw": {
+    "conferenceTitle": "Group check",
+    "conferenceHint": "Show the screen to everyone before rolling the projector, so all can confirm the movies in the urn are right.",
+    "confirm": "Everyone has checked the urn!",
+    "roll": "Roll the projector",
+    "rolling": "Projecting…",
+    "skip": "Skip animation",
+    "winner": "And the feature is",
+    "nextRound": "Slots for the next get-together",
+    "done": "Back to the urn",
+    "pickedBy": "Picked by {name}"
+  },
+  "history": {
+    "title": "Movies already shown",
+    "empty": "No sessions yet. The projector is waiting!"
+  },
+  "help": {
+    "title": "How is the urn kept fair?",
+    "tabs": [
+      "The idea",
+      "Real example",
+      "Transparency"
+    ],
+    "spirit": [
+      "Everyone puts their movies in the urn.",
+      "The projector spins and picks 1 movie by chance.",
+      "Whoever had their movie picked makes room for the others next session."
+    ],
+    "transparency": [
+      "There is no hidden trick: the app favors no one behind the scenes.",
+      "The only moment of luck is the spin of the reel. Everything else always follows the same rule.",
+      "In the Fixed Urn nobody gives up more slots than they have. They go first to whoever has the fewest."
+    ],
+    "people": [
+      "Anna",
+      "Ben",
+      "Chloe"
+    ],
+    "couple": "Couple",
+    "trioFixed": "Trio with Fixed Urn",
+    "trioFree": "Trio with Free Cap",
+    "session": "Session {count}",
+    "total": "{count} in the urn",
+    "wins": "The movie picked by {name} is drawn!"
+  }
+}
