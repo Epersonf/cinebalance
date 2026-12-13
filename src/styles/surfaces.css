@@ -1,0 +1,36 @@
+@layer components {
+  .title { font-family: var(--font-display); }
+  .neon { color: var(--color-gold); text-shadow: 0 0 8px rgb(224 177 60 / 0.7), 0 0 28px rgb(224 177 60 / 0.4); }
+  .ticket {
+    @apply relative rounded-2xl p-5 shadow-xl;
+    background: linear-gradient(160deg, #2a1a1f, #1a0f13);
+    border: 1px solid rgb(224 177 60 / 0.18);
+    border-top: 4px solid var(--accent, var(--color-gold));
+  }
+  .lift { @apply transition duration-300 hover:-translate-y-1 hover:shadow-2xl; }
+  .story { @apply rounded-xl border border-dashed border-gold/30 bg-black/25 p-4; }
+  .stub {
+    @apply flex items-center gap-2 rounded-lg px-4 py-2 font-medium text-velvet;
+    background:
+      radial-gradient(circle at 0 50%, transparent 7px, var(--color-cream) 8px) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 50%, transparent 7px, var(--color-cream) 8px) right / 51% 100% no-repeat;
+  }
+  .avatar {
+    @apply inline-flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-full border-2 bg-black/50 text-2xl;
+  }
+  .avatar img { @apply size-full object-cover; }
+  .alert { @apply mt-3 rounded-lg border border-curtain bg-curtain/25 px-3 py-2 text-sm; }
+  .progress { @apply h-1.5 flex-1 rounded-full bg-cream/15 transition-colors; }
+  .progress-on { @apply bg-gold; }
+  .backdrop { @apply fixed inset-0 z-30 flex items-center justify-center bg-black/75 p-4 backdrop-blur-sm; }
+  .marquee { @apply relative rounded-3xl px-4 py-7; }
+  .marquee::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    border: 6px dotted var(--color-gold);
+    animation: bulbs 1.2s steps(2) infinite;
+  }
+  .spotlight { background: radial-gradient(ellipse at top, rgb(224 177 60 / 0.3), #1a0f13 70%); }
+}

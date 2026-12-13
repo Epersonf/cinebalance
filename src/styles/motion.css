@@ -1,0 +1,16 @@
+.rise { animation: rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+.pop { animation: pop 0.45s cubic-bezier(0.2, 1.6, 0.4, 1) backwards; }
+.glow:not(:disabled) { animation: glow 1.8s ease-in-out infinite; }
+.confetti { position: absolute; top: -5%; width: 8px; height: 14px; animation: fall linear forwards; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.7); } }
+@keyframes glow { 50% { box-shadow: 0 0 30px 6px rgb(224 177 60 / 0.55); } }
+@keyframes bulbs { 50% { opacity: 0.35; } }
+@keyframes fall { to { transform: translate(40px, 110vh) rotate(720deg); } }
+@keyframes grain { 33% { transform: translate(-2px, 1px); } 66% { transform: translate(1px, -2px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .confetti { display: none; }
+}

@@ -1,0 +1,12 @@
+/* The artwork is used as a mask, so its colour comes from the theme. */
+@layer components {
+  .logo-halo { @apply mb-2 inline-block; filter: drop-shadow(0 0 18px rgb(224 177 60 / 0.55)); animation: float 5s ease-in-out infinite; }
+  .logo {
+    @apply block size-40 sm:size-48;
+    background: linear-gradient(115deg, #b4841f 20%, #f8c968 40%, #fff6d8 50%, #f8c968 60%, #b4841f 80%) 0 0 / 300% 100%;
+    mask: url('../assets/logo.svg') center / contain no-repeat;
+    animation: shine 4.5s ease-in-out infinite;
+  }
+}
+@keyframes float { 50% { transform: translateY(-8px) rotate(-2deg); } }
+@keyframes shine { from { background-position: 100% 0; } 60%, to { background-position: 0 0; } }

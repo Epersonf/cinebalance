@@ -1,0 +1,33 @@
+@layer components {
+  .btn {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-full px-5 py-2.5 font-bold transition duration-200;
+  }
+  .btn:not(:disabled):hover { transform: translateY(-2px) scale(1.02); }
+  .btn:not(:disabled):active { transform: scale(0.96); }
+  .btn:disabled { @apply cursor-not-allowed opacity-40; }
+  .btn-primary {
+    background: linear-gradient(180deg, #f6d277, var(--color-gold) 55%, #b4841f);
+    color: var(--color-velvet);
+    box-shadow: 0 4px 0 #7a5712, 0 10px 24px rgb(224 177 60 / 0.25);
+  }
+  .btn-ghost { @apply border border-gold/40 text-cream hover:bg-gold/10; }
+  .btn-danger { @apply bg-curtain text-cream; }
+  .field {
+    @apply w-full rounded-xl border border-gold/25 bg-black/40 px-4 py-2.5 text-base text-cream transition outline-none focus:border-gold;
+  }
+  .chip {
+    @apply cursor-pointer rounded-xl border border-gold/25 bg-black/30 px-3 py-2 transition hover:-translate-y-0.5 hover:border-gold/70;
+  }
+  .chip[aria-checked='true'], .chip[aria-pressed='true'], .chip[aria-selected='true'] {
+    @apply border-gold bg-gold/20 shadow-[0_0_16px_rgb(224_177_60/0.35)];
+  }
+  .swatch { @apply size-8 cursor-pointer rounded-full border-2 border-transparent transition hover:scale-110; }
+  .swatch[aria-checked='true'] { @apply scale-110 border-cream; }
+  .hint {
+    @apply inline-flex size-6 cursor-help items-center justify-center rounded-full border border-gold/50 text-xs font-bold text-gold;
+  }
+  .bubble {
+    @apply absolute top-8 right-0 z-20 w-56 rounded-xl bg-cream p-3 text-left text-sm font-normal whitespace-normal text-velvet shadow-2xl;
+    animation: pop 0.2s ease-out;
+  }
+}

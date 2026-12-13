@@ -1,0 +1,32 @@
+@layer components {
+  .projector {
+    --cell: 7rem;
+    position: relative;
+    width: min(100%, 24rem);
+    height: calc(var(--cell) * 3);
+    overflow: hidden;
+    border-radius: 1rem;
+    background: #050304;
+    box-shadow: 0 0 60px rgb(224 177 60 / 0.3), inset 0 0 30px black;
+  }
+  /* Sprocket holes on both edges of the film. */
+  .projector::before, .projector::after {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset-block: 0;
+    width: 1.5rem;
+    background: repeating-linear-gradient(transparent 0 0.6rem, var(--color-cream) 0.6rem 1.3rem, transparent 1.3rem 1.75rem) center / 0.7rem 100% no-repeat #050304;
+  }
+  .projector::before { left: 0; }
+  .projector::after { right: 0; }
+  .strip { transform: translateY(calc(var(--cell) * (1 - var(--position)))); will-change: transform; }
+  .cell {
+    @apply mx-7 flex items-center justify-center overflow-hidden border-x-4 text-center text-lg font-bold text-velvet;
+    height: calc(var(--cell) - 0.5rem);
+    margin-block: 0.25rem;
+    padding-inline: 0.75rem;
+    background: linear-gradient(120deg, var(--color-cream), #d9c79c);
+    border-radius: 0.4rem;
+  }
+}
